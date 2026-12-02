@@ -1,22 +1,20 @@
 # Hi, I'm Adonis Canada :wave:
 I'm a Computer Science graduate from the University of Connecticut, with a concentration in Cybersecurity and a minor in Mathematics. I build full-stack software encompassing security, education, and problem-solving.
 
-**Teaching Computer Science to K-12 students at [theCoderSchool](https://www.thecoderschool.com/) and public schools, while learning as a [Flatiron](https://flatironschool.com) apprentice. :mortar_board:**
+Teaching Computer Science to K-12 students at [theCoderSchool](https://www.thecoderschool.com/) and public schools :mortar_board: Seeking roles in data engineering and software development.
 
 ---
 
-## My current project
+## Current project
 
-- **Mixgit**, a full-stack collaboration and code-review platform that brings Git-style version control to MIT Scratch block coding. Students and educators can share projects, contribute "Remixes," and get Claude-generated feedback. Built with React, TypeScript, Next.js, and MongoDB.
-**[Live Demo](https://mixgit.tech/adonis) · [Repo](https://github.com/HunterCogan/mixgit)**
+- **ABlockCode**, a logic-first block code IDE for Roblox Studio. Encourages users to create complex systems from simple blocks, with a completion menu for nesting blocks, inline Luau, and autocompletion from API. There are 70 blocks, 10 lesson plans, and a type-aware autocomplete menu sourced from Studio’s API. Built with Luau, Cursor, and Cloudflare Workers. **[ablockcode.com](ablockcode.com)**
 
 <p align="center">
-<img width="756" height="407" alt="Screenshot 2026-07-08 at 10 38 22 PM" src="https://github.com/user-attachments/assets/efbf59b4-c6df-4f53-a88f-254875f9a848" />
+  <img width="49%" alt="Screenshot 2026-10-12 at 4 58 32 PM" src="https://github.com/user-attachments/assets/041603f7-6c77-49b5-b1a4-dfac8213c07d" />
+  <img width="49%" alt="Screenshot 2026-10-11 at 5 45 30 PM" src="https://github.com/user-attachments/assets/e7273bde-855a-4585-aaa2-92e55eb7e59d" />
 </p>
 
 ---
-
-## Tech I work with
 
 ### Languages
 
@@ -53,8 +51,6 @@ I'm a Computer Science graduate from the University of Connecticut, with a conce
 ## More about me
 
 My path into code started far before college, where I used MATLAB and C++ to create autonomous movement in a FIRST Robotics team, and competed in game jams using GameMaker and Godot. In working towards my CS degree, I grew to focus on real-world impact, especially in security and education.
-
-## Reach out
 
 - Email: adonis.a.canada@gmail.com
 - LinkedIn: [linkedin.com/in/adoniscanada](https://linkedin.com/in/adoniscanada)
